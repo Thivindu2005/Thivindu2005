@@ -50,18 +50,16 @@ Building Skills in Software & Web Development
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="middle"> <a <div align="center">
-  <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="icon"width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="icon" width="50" height="50" />
- <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="icon" width="50" height="50" />
+<a href="https://stack.rajinkhan.com/?i=github%2Chtml5%2Ccss%2Cjavascript%2Cvscode%2Cspringboot%2Cbootstrap%2Creact%2Cangular%2Ctailwindcss%2Cnodedotjs%2Cgit%2Cdocker%2Cmysql%2Cdbeaver%2Cpostman&s=slow">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://stack.rajinkhan.com/v1/stack.svg?i=github%2Chtml5%2Ccss%2Cjavascript%2Cvscode%2Cspringboot%2Cbootstrap%2Creact%2Cangular%2Ctailwindcss%2Cnodedotjs%2Cgit%2Cdocker%2Cmysql%2Cdbeaver%2Cpostman&s=slow">
+    <source media="(prefers-color-scheme: light)" srcset="https://stack.rajinkhan.com/v1/stack.svg?i=github%2Chtml5%2Ccss%2Cjavascript%2Cvscode%2Cspringboot%2Cbootstrap%2Creact%2Cangular%2Ctailwindcss%2Cnodedotjs%2Cgit%2Cdocker%2Cmysql%2Cdbeaver%2Cpostman&t=light&s=slow">
+    <img alt="Tech stack: GitHub, HTML5, CSS, JavaScript, Visual Studio Code, Spring Boot, Bootstrap, React, Angular, Tailwind CSS, Node.js, Git, Docker, MySQL, DBeaver, Postman" src="https://stack.rajinkhan.com/v1/stack.svg?i=github%2Chtml5%2Ccss%2Cjavascript%2Cvscode%2Cspringboot%2Cbootstrap%2Creact%2Cangular%2Ctailwindcss%2Cnodedotjs%2Cgit%2Cdocker%2Cmysql%2Cdbeaver%2Cpostman&t=light&s=slow">
+  </picture>
+</a>
 </div>
 <div align="center">
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/restapi-icon.svg" alt="icon" width="50" height="50" />
-  <img src="https://techstack-generator.vercel.app/graphql-icon.svg" alt="icon" width="50" height="50" />
+
 </div> </a> </p>
 
  <h3 align="left">Contribution activity:</h3>
