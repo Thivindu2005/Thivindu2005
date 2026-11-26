@@ -50,11 +50,11 @@ Building Skills in Software & Web Development
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="middle"> <a <div align="center">
-<a href="https://stack.rajinkhan.com/?i=github%2Chtml5%2Ccss%2Cjavascript%2Cvscode%2Cspringboot%2Cbootstrap%2Creact%2Cangular%2Ctailwindcss%2Cnodedotjs%2Cgit%2Cdocker%2Cmysql%2Cdbeaver%2Cpostman&s=slow">
+<a href="https://stack.rajinkhan.com/?i=github%2Chtml5%2Ccss%2Cjavascript%2Ctailwindcss%2Cbootstrap%2Cnodedotjs%2Cvscode%2Cintellijidea%2Cmysql%2Creact%2Cangular%2Cgit%2Cdocker%2Cdbeaver%2Cpostman%2Cspringboot">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://stack.rajinkhan.com/v1/stack.svg?i=github%2Chtml5%2Ccss%2Cjavascript%2Cvscode%2Cspringboot%2Cbootstrap%2Creact%2Cangular%2Ctailwindcss%2Cnodedotjs%2Cgit%2Cdocker%2Cmysql%2Cdbeaver%2Cpostman&s=slow">
-    <source media="(prefers-color-scheme: light)" srcset="https://stack.rajinkhan.com/v1/stack.svg?i=github%2Chtml5%2Ccss%2Cjavascript%2Cvscode%2Cspringboot%2Cbootstrap%2Creact%2Cangular%2Ctailwindcss%2Cnodedotjs%2Cgit%2Cdocker%2Cmysql%2Cdbeaver%2Cpostman&t=light&s=slow">
-    <img alt="Tech stack: GitHub, HTML5, CSS, JavaScript, Visual Studio Code, Spring Boot, Bootstrap, React, Angular, Tailwind CSS, Node.js, Git, Docker, MySQL, DBeaver, Postman" src="https://stack.rajinkhan.com/v1/stack.svg?i=github%2Chtml5%2Ccss%2Cjavascript%2Cvscode%2Cspringboot%2Cbootstrap%2Creact%2Cangular%2Ctailwindcss%2Cnodedotjs%2Cgit%2Cdocker%2Cmysql%2Cdbeaver%2Cpostman&t=light&s=slow">
+    <source media="(prefers-color-scheme: dark)" srcset="https://stack.rajinkhan.com/v1/stack.svg?i=github%2Chtml5%2Ccss%2Cjavascript%2Ctailwindcss%2Cbootstrap%2Cnodedotjs%2Cvscode%2Cintellijidea%2Cmysql%2Creact%2Cangular%2Cgit%2Cdocker%2Cdbeaver%2Cpostman%2Cspringboot">
+    <source media="(prefers-color-scheme: light)" srcset="https://stack.rajinkhan.com/v1/stack.svg?i=github%2Chtml5%2Ccss%2Cjavascript%2Ctailwindcss%2Cbootstrap%2Cnodedotjs%2Cvscode%2Cintellijidea%2Cmysql%2Creact%2Cangular%2Cgit%2Cdocker%2Cdbeaver%2Cpostman%2Cspringboot&t=light">
+    <img alt="Tech stack: GitHub, HTML5, CSS, JavaScript, Tailwind CSS, Bootstrap, Node.js, Visual Studio Code, IntelliJ IDEA, MySQL, React, Angular, Git, Docker, DBeaver, Postman, Spring Boot" src="https://stack.rajinkhan.com/v1/stack.svg?i=github%2Chtml5%2Ccss%2Cjavascript%2Ctailwindcss%2Cbootstrap%2Cnodedotjs%2Cvscode%2Cintellijidea%2Cmysql%2Creact%2Cangular%2Cgit%2Cdocker%2Cdbeaver%2Cpostman%2Cspringboot&t=light">
   </picture>
 </a>
 </div>
